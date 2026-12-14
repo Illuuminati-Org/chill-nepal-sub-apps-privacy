@@ -1,0 +1,42 @@
+:root {
+  /* Milky white surface hierarchy */
+  --bg-canvas: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-surface-soft: #f3f0e8;
+  --bg-surface-hover: #ece8de;
+  --bg-header: rgba(250, 248, 244, 0.9);
+
+  /* Crisp ink hierarchy (WCAG AAA / AA compliant) */
+  --ink-primary: #18181b;
+  --ink-secondary: #3f3f46;
+  --ink-muted: #52525b;
+  --ink-on-brand: #ffffff;
+
+  /* Brand & interactive accents */
+  --brand-primary: #1b4332;
+  --brand-primary-hover: #143225;
+  --brand-tint: #e8f1ec;
+
+  /* Borders & shadows */
+  --border-subtle: #e5e0d5;
+  --border-control: #8b8579;
+  --border-strong: #6b665c;
+  --shadow-card: 0 1px 2px rgba(24, 24, 27, 0.04), 0 8px 24px -12px rgba(24, 24, 27, 0.08);
+  --shadow-card-hover: 0 4px 12px rgba(24, 24, 27, 0.06), 0 16px 32px -12px rgba(24, 24, 27, 0.12);
+  --shadow-dialog: 0 24px 60px -12px rgba(24, 24, 27, 0.25), 0 0 0 1px rgba(24, 24, 27, 0.08);
+
+  /* Typography & layout */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+
+  --max-width: 1160px;
+  --reading-width: 820px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --transition-fast: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
